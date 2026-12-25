@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/repo-card.png" alt="Genesis Project: Where MEALers Connect began: an app to donate spare food." width="100%" />
+</p>
+
 
 # MEALers connect
 
